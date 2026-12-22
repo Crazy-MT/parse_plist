@@ -10,19 +10,12 @@ public class SwiftParsePlistPlugin: NSObject, FlutterPlugin {
 
   public func handle(_ call: FlutterMethodCall, result: @escaping FlutterResult) {
     switch call.method {
-        case "getPlatformVersion":
-          result("iOS " + UIDevice.current.systemVersion)
-        case "getDocumentPath":
-          let paths = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask).map(\.path)
-          result(paths.first!)
-        case "getPlist":
-          var listData: NSDictionary = NSDictionary()
-          var path: String?
-          if let args = call.arguments as? Dictionary<String, String?> {path = args["filePath"] as? String}
-          listData = NSDictionary(contentsOfFile: path!)!
-          result(listData)
-        default:
-          result(FlutterMethodNotImplemented)
-        }
+    case "getPlatformVersion":
+      result("iOS " + UIDevice.current.systemVersion)
+    case "getDocumentPath":
+      result(FileManager.default.urls(for: .documentDirectory, in: .userDomainMask).first?.path)
+    default:
+      result(FlutterMethodNotImplemented)
+    }
   }
 }

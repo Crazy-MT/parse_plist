@@ -1,3 +1,1 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-  package="com.crazymt.parseplist.parse_plist">
-</manifest>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" />

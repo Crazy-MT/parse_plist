@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>active</key>
+	<true/>
+	<key>count</key>
+	<integer>-42</integer>
+	<key>created</key>
+	<date>2024-02-29T12:30:00Z</date>
+	<key>items</key>
+	<array>
+		<string>A &amp; B</string>
+		<dict>
+			<key>id</key>
+			<integer>255</integer>
+		</dict>
+		<false/>
+	</array>
+	<key>payload</key>
+	<data>
+	AP9/
+	</data>
+	<key>price</key>
+	<real>1.25</real>
+	<key>title</key>
+	<string>你好 Flutter 👋</string>
+</dict>
+</plist>

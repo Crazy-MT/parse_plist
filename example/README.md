@@ -1,16 +1,4 @@
-# parse_plist_example
+# Plist inspector
 
-Demonstrates how to use the parse_plist plugin.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Run `flutter pub get` and `flutter run -d macos` or `flutter run -d chrome` here.
+Select the bundled XML or binary sample to compare their decoded values. Paste a plist XML document into the editor and press 解析 XML to preview the result. The copy button copies that preview. The sample files were generated from the same dictionary with Python plistlib.

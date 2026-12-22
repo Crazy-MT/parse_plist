@@ -13,14 +13,7 @@ public class ParsePlistPlugin: NSObject, FlutterPlugin {
     case "getPlatformVersion":
       result("macOS " + ProcessInfo.processInfo.operatingSystemVersionString)
     case "getDocumentPath":
-      let paths = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask).map(\.path)
-      result(paths.first!)
-    case "getPlist":
-      var listData: NSDictionary = NSDictionary()
-      var path: String?
-      if let args = call.arguments as? Dictionary<String, String?> {path = args["filePath"] as? String}
-      listData = NSDictionary(contentsOfFile: path!)!
-      result(listData)
+      result(FileManager.default.urls(for: .documentDirectory, in: .userDomainMask).first?.path)
     default:
       result(FlutterMethodNotImplemented)
     }

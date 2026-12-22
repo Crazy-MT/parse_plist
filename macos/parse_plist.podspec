@@ -4,20 +4,20 @@
 #
 Pod::Spec.new do |s|
   s.name             = 'parse_plist'
-  s.version          = '0.0.1'
-  s.summary          = 'A new Flutter Plugin.'
+  s.version          = '0.1.0'
+  s.summary          = 'Read Apple property lists with Flutter.'
   s.description      = <<-DESC
-A new Flutter Plugin.
+Read Apple property lists with Flutter.
                        DESC
-  s.homepage         = 'http://example.com'
+  s.homepage         = 'https://github.com/Crazy-MT/parse_plist'
   s.license          = { :file => '../LICENSE' }
-  s.author           = { 'Your Company' => 'email@example.com' }
+  s.author           = 'Crazy-MT'
 
   s.source           = { :path => '.' }
   s.source_files     = 'Classes/**/*'
   s.dependency 'FlutterMacOS'
 
-  s.platform = :osx, '10.11'
+  s.platform = :osx, '10.14'
   s.pod_target_xcconfig = { 'DEFINES_MODULE' => 'YES' }
   s.swift_version = '5.0'
 end
